@@ -1,0 +1,6 @@
+@WorkHangFire_HostAddress = http://localhost:5118
+
+GET {{WorkHangFire_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
